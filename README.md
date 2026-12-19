@@ -22,17 +22,24 @@ Au fil des rencontres, tes décisions changent ce que les habitants te confient.
 
 ## Jouer
 
-Dans la [dernière version](https://github.com/Nightf4llsec/ButterflyErased/releases/latest), télécharge l’archive de ton système et extrais-la entièrement.
+Pour une première installation, ouvre la [dernière version](https://github.com/Nightf4llsec/ButterflyErased/releases/latest) et choisis **un seul fichier commençant par `ButterflyErased-`**. Remplace `VERSION` par le numéro de la dernière version. Extrais toute l’archive avant de lancer le jeu.
 
-| Système | Archive | Lancement |
+| Système | Archive complète | Lancement |
 |---|---|---|
-| Windows | `win.zip` | `ButterflyErased.exe` |
-| macOS | `mac.zip` | `ButterflyErased.app` |
-| Linux | `linux.tar.bz2` | `./ButterflyErased.sh` |
+| Windows | `ButterflyErased-VERSION-win.zip` | `ButterflyErased.exe` |
+| macOS | `ButterflyErased-VERSION-mac.zip` | `ButterflyErased.app` |
+| Linux | `ButterflyErased-VERSION-linux.tar.bz2` | `./ButterflyErased.sh` |
 
-Les archives « Source code » générées par GitHub contiennent uniquement la présentation du jeu.
+**À quoi servent les fichiers `BE-delta1` ?** Le jeu les télécharge automatiquement pour mettre à jour uniquement les fichiers qui ont changé. Par exemple, `BE-delta1-0.3.20-0.3.21-linux.zip` sert à passer de la 0.3.20 à la 0.3.21 sous Linux. Il ne contient pas le jeu complet. Ne l’extrais pas dans ton installation.
 
-Dès la version 0.3.15, sélectionne **Mettre à jour** au menu principal pour vérifier les nouveautés. Le jeu installe la nouvelle version dans le dossier `ButterflyErased` de ton répertoire personnel. Tu peux conserver l’ancienne installation.
+Les archives « Source code » contiennent la présentation du projet. Le fichier `SHA256SUMS.txt` permet de vérifier les téléchargements.
+
+### Mettre le jeu à jour
+
+Depuis le menu principal, choisis **Mettre à jour → Vérifier → Installer**. Le jeu sélectionne le bon fichier pour ton système. Si aucun correctif ne correspond à ta version, il propose l’archive complète. Tu peux passer directement à la dernière version.
+
+- **Depuis la 0.3.21**, choisis **Redémarrer** après l’installation. Tu gardes le même dossier et le même raccourci.
+- **De la 0.3.15 à la 0.3.20**, choisis **Lancer le jeu** après l’installation. Ces anciennes versions créent une copie dans le dossier `ButterflyErased` de ton répertoire personnel. Utilise ensuite le nouveau lanceur.
 
 **Contenu sensible** — Le jeu aborde le deuil, la détresse psychologique, le suicide et la violence. Certaines scènes comportent des sons soudains et des effets visuels intenses. Les paramètres permettent d’atténuer les effets visuels.
 
